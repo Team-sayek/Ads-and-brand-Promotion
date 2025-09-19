@@ -165,10 +165,34 @@ body {
   padding: 8rem 9%; 
   text-align: center;
 }
+
+.contact h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--main-color, #f5f57f); /* তোমার yellowish main color */
+  position: relative;
+  display: inline-block;
+  margin-bottom: 2rem; /* নিচে extra gap */
+}
+
+/* underline fix */
+.contact h2::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;          /* লাইনটা নিচে নামিয়ে দিলাম */
+  width: 60px;            /* লাইন ছোট */
+  height: 3px;
+  background: #ff66b2;    /* pink underline */
+  border-radius: 3px;
+}
+
 .contact-form {
   max-width: 700px; 
   margin: auto;
 }
+
 .contact-form input, 
 .contact-form textarea {
   width: 100%; 
@@ -178,7 +202,9 @@ body {
   background: #1a1a2e; 
   color: var(--text-color); 
   border: 1px solid #333;
+  font-size: 1rem;
 }
+
 
 /* FOOTER */
 .footer {
